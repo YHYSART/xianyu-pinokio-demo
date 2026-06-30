@@ -1,0 +1,7 @@
+{
+  "name": "xianyu-demo",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "echo 项目启动成功"
+  }
+}
